@@ -1,0 +1,22 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.extensionActivationMode": "always",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM10",
+  "idf.currentSetup": "D:/Espressif/frameworks/esp-idf-v5.4/",
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "d:\\esp32_env\\Espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20250707/openocd-esp32/share/openocd/scripts",
+    "IDF_CCACHE_ENABLE": "1",
+    "ESP_ROM_ELF_DIR": "d:\\esp32_env\\Espressif\\tools\\esp-rom-elfs\\20241011/",
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "D:\\Espressif\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=d:\\_master\\Documents\\_lxr_ws\\diy\\1\\salary_cat\\build"
+  ],
+  "idf.flashType": "JTAG"
+}
